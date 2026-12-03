@@ -1,6 +1,5 @@
 'use client'
 
-import Link from 'next/link'
 import { site } from '@/content/site'
 
 const IS_DEV = process.env.NODE_ENV === 'development'

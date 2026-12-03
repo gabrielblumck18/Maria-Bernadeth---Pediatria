@@ -38,6 +38,10 @@ export const site = {
     wazeLink: 'https://waze.com/ul?ll=-20.2956,-40.3081&navigate=yes',
   },
   insurance: ['Particular', 'Unimed'],
+  coverage: {
+    cities: ['Vitória', 'Vila Velha'],
+    state: 'ES',
+  },
   credentials: [
     {
       icon: 'university' as const,

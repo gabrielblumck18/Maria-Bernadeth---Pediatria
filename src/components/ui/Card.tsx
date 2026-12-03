@@ -15,10 +15,8 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>(function Card(
       ref={ref}
       className={cn(
         'rounded-2xl bg-white shadow-sm border border-neutral-100 p-6',
-        hoverable && [
-          'transition-all duration-300 ease-out',
-          'hover:-translate-y-1 hover:shadow-md hover:border-[var(--color-primary)]/20',
-        ],
+        hoverable &&
+        'transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-md hover:border-[var(--color-primary)]/20',
         className
       )}
       {...props}

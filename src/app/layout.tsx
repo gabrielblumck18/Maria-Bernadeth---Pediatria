@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from 'next'
 import { Fraunces, Inter } from 'next/font/google'
 import { site } from '@/content/site'
-import Header from '@/components/layout/Header'
-import Footer from '@/components/layout/Footer'
-import MobileActionBar from '@/components/layout/MobileActionBar'
-import ConsentBanner from '@/components/layout/ConsentBanner'
+import { Header } from '@/components/layout/Header'
+import { Footer } from '@/components/layout/Footer'
+import { MobileActionBar } from '@/components/layout/MobileActionBar'
+import ConsentBanner from '@/components/sections/ConsentBanner'
 import '@/app/globals.css'
 
 // ─── Fonts ───────────────────────────────────────────────────────────────────
